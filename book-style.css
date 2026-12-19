@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+
+:root {
+    --green: #193b2b;
+    --green-light: #315640;
+    --red: #843b3b;
+    --cream: #f5efe4;
+    --paper: #fffaf1;
+    --gold: #b69a64;
+    --brown: #705b45;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: var(--green);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, var(--green), #102b20);
+    color: var(--paper);
+    border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #d7c49b;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.decor {
+    font-size: 24px;
+    letter-spacing: 12px;
+    color: #d7c49b;
+    margin-bottom: 20px;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 25px 75px;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 35px;
+    color: var(--red);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 6px;
+}
+
+.back:hover {
+    color: var(--green-light);
+}
+
+.book-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.book-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 500;
+}
+
+.book-title p {
+    margin-top: 12px;
+    color: var(--brown);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.gold-line {
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+.book-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 45px;
+    padding: 35px;
+    background: var(--paper);
+    border: 1px solid #e7ddca;
+    box-shadow: 0 12px 30px rgba(37, 47, 34, 0.1);
+}
+
+.cover-container {
+    text-align: center;
+}
+
+.cover {
+    width: 100%;
+    max-width: 270px;
+    height: 390px;
+    object-fit: cover;
+    background: #e9dfcd;
+    border: 6px solid white;
+    outline: 1px solid #d8c8a9;
+    box-shadow: 8px 12px 22px rgba(37, 47, 34, 0.2);
+}
+
+.cover-caption {
+    margin-top: 18px;
+    color: var(--brown);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.description h3,
+.author h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.description p {
+    color: #554a3b;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.author {
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid #dfd2bd;
+}
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.author-photo {
+    width: 115px;
+    height: 140px;
+    object-fit: cover;
+    object-position: center top;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(37, 47, 34, 0.15);
+}
+
+.author-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.author-years {
+    color: var(--red);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.author-bio {
+    color: var(--brown);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.facts {
+    margin-top: 40px;
+    padding: 35px;
+    background: linear-gradient(135deg, #e9e1d2, #f3eadc);
+    border: 1px solid #d8c8a9;
+    box-shadow: 0 9px 22px rgba(37, 47, 34, 0.07);
+}
+
+.facts h3 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 28px;
+}
+
+.facts h3::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    background: var(--gold);
+    margin: 15px auto 0;
+}
+
+.facts ul {
+    list-style: none;
+}
+
+.facts li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 18px;
+    color: #554a3b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.facts li::before {
+    content: "✦";
+        position: absolute;
+        left: 0;
+        color: var(--red);
+        }
+    
+        .final-note {
+            text-align: center;
+            margin: 40px 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: var(--brown);
+            font-size: 17px;
+        }
+    
+        footer {
+            text-align: center;
+            padding: 28px;
+            background: var(--green);
+            color: #e8dcc5;
+            border-top: 3px solid var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 14px;
+        }
+    
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 34px;
+            }
+    
+            main {
+                padding: 35px 16px 55px;
+            }
+    
+            .book-title h2 {
+                font-size: 34px;
+            }
+    
+            .book-container {
+                grid-template-columns: 1fr;
+                padding: 22px;
+                gap: 35px;
+            }
+    
+            .cover {
+                max-width: 230px;
+                height: 340px;
+            }
+    
+            .author-info {
+                align-items: flex-start;
+                gap: 15px;
+            }
+    
+            .author-photo {
+                width: 95px;
+                height: 120px;
+            }
+    
+            .facts {
+                padding: 25px 20px;
+            }
+        }
